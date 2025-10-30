@@ -3,10 +3,10 @@ title: "Data Handling: Group Project, Part 1"
 subtitle: "Data Handling"
 author:
   - name: Author1, Jan Dietrich 
-  - name: Author2, Name
-  - name: Author3, Name
-  - name: Author4, Name
-  - name: Author5, Name
+  - name: Author2, Joel Rathgeb
+  - name: Author3, Julius Schneider
+  - name: Author4, Luis Alexander Schiele Sanchez
+  - name: Author5, Pablo Bautista
 date: "November 2025"
 format:
   html:
