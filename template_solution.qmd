@@ -5,7 +5,7 @@ author:
   - name: Author1, Jan Dietrich 
   - name: Author2, Joel Rathgeb
   - name: Author3, Julius Schneider
-  - name: Author4, Luis Alexander Schiele Sanchez
+  - name: Author4, Luis Alexander Sanchez
   - name: Author5, Pablo Bautista
 date: "November 2025"
 format:
